@@ -1,0 +1,553 @@
+{
+	"indent": "\t",
+	"semverGroups": [
+		{
+			"range": "^"
+		}
+	],
+	"customTypes": {
+		"engines": {
+			"path": "engines",
+			"strategy": "versionsByName"
+		}
+	},
+	"versionGroups": [
+		{
+			"label": "Banned dependencies: classnames(->clsx), concurrently(->pnpm), cross-env(->wsl),@automattic/webpack-rtl-plugin(->internal-build)",
+			"dependencies": [
+				"classnames",
+				"concurrently",
+				"cross-env",
+				"@automattic/webpack-rtl-plugin"
+			],
+			"packages": [
+				"**"
+			],
+			"isBanned": true
+		},
+		{
+			"label": "block-library pins @types/lodash 4.14.182 until its remaining lodash use is removed",
+			"dependencies": [
+				"@types/lodash"
+			],
+			"packages": [
+				"@woocommerce/block-library"
+			],
+			"isIgnored": true
+		},
+		{
+			"label": "Shared type declarations",
+			"dependencyTypes": [
+				"prod",
+				"dev",
+				"pnpmOverrides"
+			],
+			"dependencies": [
+				"@types/debug",
+				"@types/jest",
+				"@types/lodash",
+				"@types/node",
+				"@types/prop-types",
+				"@types/qs",
+				"@types/react",
+				"@types/react-dom",
+				"@types/react-transition-group",
+				"@types/semver"
+			],
+			"packages": [
+				"**"
+			],
+			"policy": "catalog"
+		},
+		{
+			"dependencies": [
+				"node"
+			],
+			"dependencyTypes": [
+				"engines"
+			],
+			"pinVersion": "^24.15.0",
+			"packages": [
+				"**"
+			]
+		},
+		{
+			"label": "block-library pins these differently from the wp-min catalog",
+			"dependencies": [
+				"@automattic/color-studio",
+				"@storybook/*",
+				"@testing-library/*",
+				"@typescript-eslint/*",
+				"@wordpress/autop",
+				"@wordpress/private-apis",
+				"@wordpress/style-engine",
+				"eslint*"
+			],
+			"packages": [
+				"@woocommerce/block-library"
+			],
+			"isIgnored": true
+		},
+		{
+			"label": "internal-build generates version-constrained vendored types for these dependencies",
+			"dependencies": [
+				"@wordpress/core-data",
+				"@wordpress/data",
+				"@wordpress/editor",
+				"@wordpress/notices"
+			],
+			"packages": [
+				"@woocommerce/internal-build"
+			],
+			"isIgnored": true
+		},
+		{
+			"dependencies": [
+				"@typescript-eslint/**"
+			],
+			"pinVersion": "^8.63.0",
+			"packages": [
+				"**"
+			]
+		},
+		{
+			"label": "typescript-eslint meta-package (flat config); keep aligned with @typescript-eslint/*",
+			"dependencies": [
+				"typescript-eslint"
+			],
+			"pinVersion": "^8.63.0",
+			"packages": [
+				"**"
+			]
+		},
+		{
+			"dependencies": [
+				"eslint-plugin-testing-library"
+			],
+			"pinVersion": "^7.16.2",
+			"packages": [
+				"**"
+			]
+		},
+		{
+			"label": "Shared build tooling",
+			"dependencyTypes": [
+				"prod",
+				"dev",
+				"pnpmOverrides"
+			],
+			"dependencies": [
+				"@babel/cli",
+				"@babel/core",
+				"@babel/plugin-syntax-jsx",
+				"@babel/preset-env",
+				"@babel/preset-react",
+				"@babel/preset-typescript",
+				"@babel/runtime",
+				"@commander-js/extra-typings",
+				"@jest/globals",
+				"@oclif/core",
+				"@wordpress/browserslist-config",
+				"@wordpress/env",
+				"@wordpress/jest-preset-default",
+				"@wordpress/postcss-plugins-preset",
+				"@wordpress/prettier-config",
+				"@wordpress/scripts",
+				"axios",
+				"babel-jest",
+				"babel-loader",
+				"babel-plugin-transform-react-remove-prop-types",
+				"commander",
+				"copy-webpack-plugin",
+				"css-loader",
+				"eslint",
+				"jest",
+				"jest-circus",
+				"jest-environment-jsdom",
+				"jest-environment-node",
+				"jest-fixed-jsdom",
+				"mini-css-extract-plugin",
+				"postcss",
+				"postcss-loader",
+				"prettier",
+				"rimraf",
+				"sass",
+				"sass-loader",
+				"simple-git",
+				"ts-jest",
+				"typescript",
+				"webpack",
+				"webpack-cli"
+			],
+			"packages": [
+				"**"
+			],
+			"policy": "catalog"
+		},
+		{
+			"label": "Preserve public ESLint peer compatibility ranges",
+			"dependencyTypes": [
+				"peer"
+			],
+			"dependencies": [
+				"eslint"
+			],
+			"packages": [
+				"**"
+			],
+			"isIgnored": true
+		},
+		{
+			"label": "React-related dependencies: React 18",
+			"dependencies": [
+				"react",
+				"react-dom",
+				"@types/react-dom",
+				"@types/react"
+			],
+			"pinVersion": "18.3.x",
+			"packages": [
+				"**"
+			]
+		},
+		{
+			"dependencies": [
+				"@testing-library/react"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "^16.x.x"
+		},
+		{
+			"dependencies": [
+				"@testing-library/jest-dom"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "^6.x.x"
+		},
+		{
+			"dependencies": [
+				"config"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "3.3.7"
+		},
+		{
+			"dependencies": [
+				"ignore-loader"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "0.1.x"
+		},
+		{
+			"dependencies": [
+				"raw-loader"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "4.0.x"
+		},
+		{
+			"dependencies": [
+				"fork-ts-checker-webpack-plugin"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "9.0.x"
+		},
+		{
+			"dependencies": [
+				"progress-bar-webpack-plugin"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "2.1.x"
+		},
+		{
+			"dependencies": [
+				"circular-dependency-plugin"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "5.2.x"
+		},
+		{
+			"dependencies": [
+				"webpack-rtl-plugin"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "2.0.x"
+		},
+		{
+			"dependencies": [
+				"webpack-remove-empty-scripts"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "1.0.x"
+		},
+		{
+			"dependencies": [
+				"moment-timezone-data-webpack-plugin"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "1.5.x"
+		},
+		{
+			"dependencies": [
+				"webpack-bundle-analyzer"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "4.9.x"
+		},
+		{
+			"dependencies": [
+				"@playwright/test"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "^1.63.0"
+		},
+		{
+			"dependencies": [
+				"playwright-ctrf-json-reporter"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "0.0.27"
+		},
+		{
+			"dependencies": [
+				"@wordpress/jest-console",
+				"@wordpress/e2e-test-utils"
+			],
+			"packages": [
+				"**"
+			],
+			"isIgnored": true
+		},
+		{
+			"dependencies": [
+				"@wordpress/router",
+				"@wordpress/edit-site",
+				"@wordpress/private-apis"
+			],
+			"packages": [
+				"@woocommerce/admin-library"
+			],
+			"isIgnored": true
+		},
+		{
+			"dependencies": [
+				"@wordpress/**"
+			],
+			"packages": [
+				"@woocommerce/experimental"
+			],
+			"isIgnored": true
+		},
+		{
+			"dependencies": [
+				"@wordpress/eslint-plugin"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "25.6.0"
+		},
+		{
+			"label": "Ensure @woocommerce/* dependencies are locked to the monorepo itself - except certain dependencies (migration pending).",
+			"dependencies": [
+				"@woocommerce/settings"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "1.0.0"
+		},
+		{
+			"label": "Ensure @woocommerce/* dependencies are locked to the monorepo itself (except peer-deps for now).",
+			"dependencyTypes": [
+				"prod",
+				"dev"
+			],
+			"dependencies": [
+				"@woocommerce/*"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "workspace:*"
+		},
+		{
+			"label": "@wordpress/* build-dependencies (always ahead of runtime-dependencies)",
+			"dependencies": [
+				"@wordpress/babel-plugin-import-jsx-pragma",
+				"@wordpress/babel-preset-default",
+				"@wordpress/dependency-extraction-webpack-plugin",
+				"@wordpress/postcss-themes"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "next"
+		},
+		{
+			"dependencies": [
+				"@wordpress/global-styles-engine"
+			],
+			"packages": [
+				"**"
+			],
+			"isIgnored": true
+		},
+		{
+			"label": "@wordpress/* dependencies that WooCommerce bundles instead of externalizing to WordPress",
+			"dependencyTypes": [
+				"prod",
+				"dev"
+			],
+			"dependencies": [
+				"@wordpress/admin-ui",
+				"@wordpress/base-styles",
+				"@wordpress/dataviews",
+				"@wordpress/fields",
+				"@wordpress/icons",
+				"@wordpress/interface",
+				"@wordpress/style-runtime",
+				"@wordpress/theme",
+				"@wordpress/ui",
+				"@wordpress/undo-manager",
+				"@wordpress/views"
+			],
+			"packages": [
+				"**"
+			],
+			"policy": "catalog"
+		},
+		{
+			"label": "@wordpress/* runtime-dependencies (pnpm 10 requires valid semver in peerDependencies, so peer deps are excluded here)",
+			"dependencyTypes": [
+				"prod",
+				"dev"
+			],
+			"dependencies": [
+				"@wordpress/**"
+			],
+			"packages": [
+				"**"
+			],
+			"policy": "catalog"
+		},
+		{
+			"dependencies": [
+				"clsx"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "2.1.x"
+		},
+		{
+			"dependencies": [
+				"rtlcss"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "4.3.x"
+		},
+		{
+			"dependencyTypes": [
+				"prod",
+				"dev"
+			],
+			"dependencies": [
+				"@wordpress/stylelint-config",
+				"stylelint"
+			],
+			"packages": [
+				"**"
+			],
+			"policy": "catalog"
+		},
+		{
+			"dependencies": [
+				"uuid"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "^11.1.1"
+		},
+		{
+			"dependencies": [
+				"ts-loader"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "9.5.x"
+		},
+		{
+			"dependencies": [
+				"dompurify"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "3.4.17"
+		},
+		{
+			"dependencies": [
+				"@automattic/site-admin"
+			],
+			"packages": [
+				"**"
+			],
+			"pinVersion": "^0.0.1"
+		},
+		{
+			"label": "Only manage versions for these dependencies",
+			"dependencies": [
+				"@automattic/color-studio",
+				"@typescript-eslint/**",
+				"config",
+				"eslint"
+			],
+			"packages": [
+				"**"
+			]
+		},
+		{
+			"label": "Ignore versions for everything else",
+			"dependencies": [
+				"**"
+			],
+			"packages": [
+				"**"
+			],
+			"isIgnored": true
+		}
+	]
+}
